@@ -1,0 +1,2 @@
+Seja bem vindo ao Wiki de treinamentos da AZ-700.
+Aqui todo o conteúdo utilizado no treinamento da AZ-700 estará publicado, com linhas de comandos e outros recursos para se preparar para a certificação AZ-700 da Microsoft.
